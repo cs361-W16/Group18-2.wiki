@@ -3,10 +3,10 @@ Here is how this assignment will be graded. Notice that there will be both indiv
 
 # Group **Grading** 
  %	Item  
-5	Get a functioning version of game in your repo  
-5	Add wiki page describing target framework, layout and user  
-10	Select top 3 individual prototypes 
-15	Paper Prototype (With three states: Regular, Blank, and Error)  
+5	~~Get a functioning version of game in your repo~~  
+5	~~Add wiki page describing target framework, layout and user~~  
+10	~~Select top 3 individual prototypes~~  
+15	~~Paper Prototype (With three states: Regular, Blank, and Error)~~  
 10	Divide implementation into tasks, at least one per teammate  
 5	Input tasks in Github Issue Tracker + assign to Team member  
 50%	Total:  
