@@ -3,7 +3,7 @@ Target device will be on a browser, in which the user is accessing through a lap
 Current styling of game and code will not fit in a phone browser.  
 
 # Target Layout:  
-Final designs to be determined.  
+![](http://i.imgur.com/5aGqVSt.png)
 
 # Target User:  
 * User is able to use a mouse to point and click  
