@@ -13,9 +13,8 @@
 * fix error handling (Alex)  
 * prettify the game a bit  
 
-## GROUP GRADING:
 http://web.engr.oregonstate.edu/~hiltonm/classes/cs361/assignment3.html
-
+## GROUP GRADING:
 10	Setup TravisCI for your project  
 15	Three UML Class Diagrams: Before, Proposal, and Implementation  
 10	Incorporate one Design Pattern (Hint, it should include object inheritance)  
