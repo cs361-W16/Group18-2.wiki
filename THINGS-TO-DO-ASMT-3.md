@@ -1,7 +1,18 @@
-## GROUP SPECIFIC:  
+
+## SCHEDULE
+* Finish DESIGN work by end of week (DUE FEB 13th, 2016)
+ * POST the picture onto Github (take a photo or screenshot and upload it somewhere, don't email it)
+* Break out into tasks by SUNDAY NIGHT (DUE FEB 14th, 2016)
+ * Put on Github Issues
+* CODE THROUGH THE WEEK (ASSIGNMENT DUE FEB 19th, 2016)
+ * fork, branch, PRS
+ * make sure 90%+ code coverage
+ * USE TRAVIS CI (Alex used it before, so I can teach)
+## GROUP SPECIFIC TASKS:  
 * Get on slack  
 * fix error handling (Alex)  
 * prettify the game a bit  
+
 
 ## GROUP GRADING:
 10	Setup TravisCI for your project  
