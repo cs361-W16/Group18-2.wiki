@@ -5,7 +5,7 @@
 * Break out into tasks by SUNDAY NIGHT (DUE FEB 14th, 2016)
  * Put on Github Issues
 * CODE THROUGH THE WEEK (ASSIGNMENT DUE FEB 19th, 2016)
- * fork, branch, PRS
+ * fork, branch, PRs
  * make sure 90%+ code coverage
  * USE TRAVIS CI (Alex used it before, so I can teach)
 ## GROUP SPECIFIC TASKS:  
@@ -13,8 +13,9 @@
 * fix error handling (Alex)  
 * prettify the game a bit  
 
-
 ## GROUP GRADING:
+http://web.engr.oregonstate.edu/~hiltonm/classes/cs361/assignment3.html
+
 10	Setup TravisCI for your project  
 15	Three UML Class Diagrams: Before, Proposal, and Implementation  
 10	Incorporate one Design Pattern (Hint, it should include object inheritance)  
