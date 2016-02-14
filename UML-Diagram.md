@@ -1,6 +1,11 @@
 # UML Diagram
 
-Here's my initial design:
-![](http://i.imgur.com/4v1Zhkr.png)
+## Initial Design
+======
+![](http://i.imgur.com/QQ7UpUL.png)
 
-Any comments?
+## Proposal
+======
+![](http://i.imgur.com/Ou5qosk.png)
+
+Comments?
