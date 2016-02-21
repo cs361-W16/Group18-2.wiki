@@ -10,7 +10,6 @@
 
 ## Implementation
 ======
-TBD
-
+![](http://puu.sh/nfFIn/3a5ce44cbc.jpg)
 
 Comments?
